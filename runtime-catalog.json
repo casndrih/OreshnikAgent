@@ -4,10 +4,10 @@
     {
       "id": "termux-arm64",
       "name": "Termux ARM64 Developer Tools",
-      "version": "Sun--15-Nov-2026-06-51-54-UTC-5568d644662e",
+      "version": "Tue--1-Dec-2026-22-01-25-UTC-ef6fb8a68935",
       "description": "ARM64 Android/Bionic tools from the signed Termux main repository: Bash, Git, OpenSSH, curl, wget, jq, ripgrep, SQLite, rsync, networking and core utilities.",
       "url": "https://github.com/casndrih/OreshnikAgent/releases/download/termux-runtime-packs/termux-arm64.zip",
-      "sha256": "88916cd26a1541442160607fb989c254e47d6448c4ec589a038e9cb910a0c5bc"
+      "sha256": "6784a664e5077dcb7f192c7040a018926bb4d64a57569f2257179df830162344"
     }
   ],
   "format": {
